@@ -274,7 +274,9 @@ const GALLERY = {
             } else {
                 m = document.createElement('img');
                 m.src = it.src;
-                m.alt = '';
+                /* alt descriptivo: antes iba vacio y era una perdida para
+                   busqueda de imagenes y accesibilidad */
+                m.alt = it.title ? (it.title + (it.caption ? '. ' + it.caption : '')) : '';
                 m.decoding = 'async';
                 m.draggable = false;
                 fr.append(m);

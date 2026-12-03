@@ -10,6 +10,8 @@
     <meta name="author" content="NOOVA Designs">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://noovadesigns.com/">
+    <meta name="geo.region" content="CO-CAL">
+    <meta name="geo.placename" content="Manizales, Caldas, Colombia">
     <meta name="theme-color" content="#08080B">
 
     <!-- Favicon & PWA -->
@@ -44,27 +46,377 @@
 
     <!-- Datos estructurados JSON-LD (Schema.org) -->
     <script type="application/ld+json">
-    {
+{
       "@context": "https://schema.org",
-      "@type": "HomeAndConstructionBusiness",
-      "name": "NOOVA Designs",
-      "alternateName": "NOOVA",
-      "url": "https://noovadesigns.com/",
-      "logo": "https://noovadesigns.com/assets/img/noova-logo.png",
-      "image": "https://noovadesigns.com/preview.jpg",
-      "description": "Especialistas en diseño de iluminación arquitectónica, domótica, automatización residencial y comercial, audio multizona y tecnología para espacios.",
-      "telephone": "+573008834795",
-      "priceRange": "$$$",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "CO"
-      },
-      "sameAs": [
-        "https://www.instagram.com/noova.domotica/",
-        "https://web.facebook.com/NOOVADESIGNS",
-        "https://www.youtube.com/@noovasmartliving"
+      "@graph": [
+            {
+                  "@type": "Organization",
+                  "@id": "https://noovadesigns.com/#organization",
+                  "name": "NOOVA Designs",
+                  "alternateName": "NOOVA",
+                  "url": "https://noovadesigns.com/",
+                  "logo": {
+                        "@type": "ImageObject",
+                        "@id": "https://noovadesigns.com/#logo",
+                        "url": "https://noovadesigns.com/assets/img/noova-logo.png",
+                        "contentUrl": "https://noovadesigns.com/assets/img/noova-logo.png",
+                        "width": 144,
+                        "height": 139,
+                        "caption": "NOOVA Designs"
+                  },
+                  "image": {
+                        "@id": "https://noovadesigns.com/#logo"
+                  },
+                  "description": "NOOVA Designs integra iluminación arquitectónica, domótica, automatización, audio, seguridad electrónica y redes para espacios residenciales y comerciales.",
+                  "slogan": "Diseñamos cómo se siente un espacio.",
+                  "telephone": "+57-300-883-4795",
+                  "taxID": "16079385",
+                  "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "Calle 12 #04-80, Villa Pilar",
+                        "addressLocality": "Manizales",
+                        "addressRegion": "Caldas",
+                        "addressCountry": "CO"
+                  },
+                  "areaServed": [
+                        {
+                              "@type": "City",
+                              "name": "Manizales"
+                        },
+                        {
+                              "@type": "Country",
+                              "name": "Colombia"
+                        }
+                  ],
+                  "sameAs": [
+                        "https://www.instagram.com/noova.domotica/",
+                        "https://web.facebook.com/NOOVADESIGNS",
+                        "https://www.youtube.com/@noovasmartliving"
+                  ],
+                  "contactPoint": {
+                        "@type": "ContactPoint",
+                        "contactType": "sales",
+                        "telephone": "+57-300-883-4795",
+                        "availableLanguage": [
+                              "es"
+                        ],
+                        "url": "https://wa.me/573008834795"
+                  },
+                  "knowsAbout": [
+                        "iluminación arquitectónica",
+                        "domótica",
+                        "automatización de espacios",
+                        "audio multizona",
+                        "seguridad electrónica",
+                        "redes y conectividad",
+                        "diseño de interiores",
+                        "eficiencia energética"
+                  ]
+            },
+            {
+                  "@type": "WebSite",
+                  "@id": "https://noovadesigns.com/#website",
+                  "url": "https://noovadesigns.com/",
+                  "name": "NOOVA Designs",
+                  "inLanguage": "es-CO",
+                  "publisher": {
+                        "@id": "https://noovadesigns.com/#organization"
+                  }
+            },
+            {
+                  "@type": "WebPage",
+                  "@id": "https://noovadesigns.com/#webpage",
+                  "url": "https://noovadesigns.com/",
+                  "name": "NOOVA Designs | Iluminación Arquitectónica, Domótica y Automatización",
+                  "isPartOf": {
+                        "@id": "https://noovadesigns.com/#website"
+                  },
+                  "about": {
+                        "@id": "https://noovadesigns.com/#business"
+                  },
+                  "inLanguage": "es-CO",
+                  "primaryImageOfPage": {
+                        "@type": "ImageObject",
+                        "url": "https://noovadesigns.com/preview.jpg",
+                        "width": 1200,
+                        "height": 630
+                  }
+            },
+            {
+                  "@type": [
+                        "HomeAndConstructionBusiness",
+                        "LocalBusiness"
+                  ],
+                  "@id": "https://noovadesigns.com/#business",
+                  "name": "NOOVA Designs",
+                  "url": "https://noovadesigns.com/",
+                  "image": "https://noovadesigns.com/preview.jpg",
+                  "logo": {
+                        "@id": "https://noovadesigns.com/#logo"
+                  },
+                  "description": "NOOVA Designs integra iluminación arquitectónica, domótica, automatización, audio, seguridad electrónica y redes para espacios residenciales y comerciales.",
+                  "telephone": "+57-300-883-4795",
+                  "priceRange": "$$$",
+                  "currenciesAccepted": "COP",
+                  "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "Calle 12 #04-80, Villa Pilar",
+                        "addressLocality": "Manizales",
+                        "addressRegion": "Caldas",
+                        "addressCountry": "CO"
+                  },
+                  "areaServed": [
+                        {
+                              "@type": "City",
+                              "name": "Manizales"
+                        },
+                        {
+                              "@type": "Country",
+                              "name": "Colombia"
+                        }
+                  ],
+                  "sameAs": [
+                        "https://www.instagram.com/noova.domotica/",
+                        "https://web.facebook.com/NOOVADESIGNS",
+                        "https://www.youtube.com/@noovasmartliving"
+                  ],
+                  "parentOrganization": {
+                        "@id": "https://noovadesigns.com/#organization"
+                  },
+                  "hasOfferCatalog": {
+                        "@type": "OfferCatalog",
+                        "name": "Servicios de NOOVA Designs",
+                        "itemListElement": [
+                              {
+                                    "@type": "Offer",
+                                    "itemOffered": {
+                                          "@type": "Service",
+                                          "name": "Iluminación arquitectónica",
+                                          "description": "Luz bien ubicada para resaltar la arquitectura y dar confort a cada momento.",
+                                          "serviceType": "Iluminación arquitectónica",
+                                          "provider": {
+                                                "@id": "https://noovadesigns.com/#business"
+                                          },
+                                          "areaServed": [
+                                                {
+                                                      "@type": "City",
+                                                      "name": "Manizales"
+                                                },
+                                                {
+                                                      "@type": "Country",
+                                                      "name": "Colombia"
+                                                }
+                                          ]
+                                    }
+                              },
+                              {
+                                    "@type": "Offer",
+                                    "itemOffered": {
+                                          "@type": "Service",
+                                          "name": "Automatización y domótica",
+                                          "description": "Escenas y controles que adaptan el espacio a tu rutina.",
+                                          "serviceType": "Automatización y domótica",
+                                          "provider": {
+                                                "@id": "https://noovadesigns.com/#business"
+                                          },
+                                          "areaServed": [
+                                                {
+                                                      "@type": "City",
+                                                      "name": "Manizales"
+                                                },
+                                                {
+                                                      "@type": "Country",
+                                                      "name": "Colombia"
+                                                }
+                                          ]
+                                    }
+                              },
+                              {
+                                    "@type": "Offer",
+                                    "itemOffered": {
+                                          "@type": "Service",
+                                          "name": "Integración del espacio",
+                                          "description": "Acompañamiento en decisiones de interiorismo para conectar estética, luz y función.",
+                                          "serviceType": "Integración del espacio",
+                                          "provider": {
+                                                "@id": "https://noovadesigns.com/#business"
+                                          },
+                                          "areaServed": [
+                                                {
+                                                      "@type": "City",
+                                                      "name": "Manizales"
+                                                },
+                                                {
+                                                      "@type": "Country",
+                                                      "name": "Colombia"
+                                                }
+                                          ]
+                                    }
+                              },
+                              {
+                                    "@type": "Offer",
+                                    "itemOffered": {
+                                          "@type": "Service",
+                                          "name": "Audio y entretenimiento",
+                                          "description": "Sonido y entretenimiento integrados a la experiencia del hogar.",
+                                          "serviceType": "Audio y entretenimiento",
+                                          "provider": {
+                                                "@id": "https://noovadesigns.com/#business"
+                                          },
+                                          "areaServed": [
+                                                {
+                                                      "@type": "City",
+                                                      "name": "Manizales"
+                                                },
+                                                {
+                                                      "@type": "Country",
+                                                      "name": "Colombia"
+                                                }
+                                          ]
+                                    }
+                              },
+                              {
+                                    "@type": "Offer",
+                                    "itemOffered": {
+                                          "@type": "Service",
+                                          "name": "Seguridad electrónica",
+                                          "description": "Cámaras, accesos y soluciones de seguridad según cada proyecto.",
+                                          "serviceType": "Seguridad electrónica",
+                                          "provider": {
+                                                "@id": "https://noovadesigns.com/#business"
+                                          },
+                                          "areaServed": [
+                                                {
+                                                      "@type": "City",
+                                                      "name": "Manizales"
+                                                },
+                                                {
+                                                      "@type": "Country",
+                                                      "name": "Colombia"
+                                                }
+                                          ]
+                                    }
+                              },
+                              {
+                                    "@type": "Offer",
+                                    "itemOffered": {
+                                          "@type": "Service",
+                                          "name": "Redes y conectividad",
+                                          "description": "Una base de conexión organizada para que la tecnología funcione.",
+                                          "serviceType": "Redes y conectividad",
+                                          "provider": {
+                                                "@id": "https://noovadesigns.com/#business"
+                                          },
+                                          "areaServed": [
+                                                {
+                                                      "@type": "City",
+                                                      "name": "Manizales"
+                                                },
+                                                {
+                                                      "@type": "Country",
+                                                      "name": "Colombia"
+                                                }
+                                          ]
+                                    }
+                              }
+                        ]
+                  }
+            },
+            {
+                  "@type": "ItemList",
+                  "@id": "https://noovadesigns.com/#servicios",
+                  "name": "Servicios",
+                  "itemListElement": [
+                        {
+                              "@type": "ListItem",
+                              "position": 1,
+                              "name": "Iluminación arquitectónica",
+                              "url": "https://noovadesigns.com/#servicios"
+                        },
+                        {
+                              "@type": "ListItem",
+                              "position": 2,
+                              "name": "Automatización y domótica",
+                              "url": "https://noovadesigns.com/#servicios"
+                        },
+                        {
+                              "@type": "ListItem",
+                              "position": 3,
+                              "name": "Integración del espacio",
+                              "url": "https://noovadesigns.com/#servicios"
+                        },
+                        {
+                              "@type": "ListItem",
+                              "position": 4,
+                              "name": "Audio y entretenimiento",
+                              "url": "https://noovadesigns.com/#servicios"
+                        },
+                        {
+                              "@type": "ListItem",
+                              "position": 5,
+                              "name": "Seguridad electrónica",
+                              "url": "https://noovadesigns.com/#servicios"
+                        },
+                        {
+                              "@type": "ListItem",
+                              "position": 6,
+                              "name": "Redes y conectividad",
+                              "url": "https://noovadesigns.com/#servicios"
+                        }
+                  ]
+            },
+            {
+                  "@type": "FAQPage",
+                  "@id": "https://noovadesigns.com/#faq",
+                  "mainEntity": [
+                        {
+                              "@type": "Question",
+                              "name": "¿Puedo mejorar un espacio existente?",
+                              "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "Se evalúa el lugar y lo que puede aprovecharse."
+                              }
+                        },
+                        {
+                              "@type": "Question",
+                              "name": "¿Debo hacer todo el proyecto de una vez?",
+                              "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "Se revisa la posibilidad de etapas según alcance."
+                              }
+                        },
+                        {
+                              "@type": "Question",
+                              "name": "¿Qué necesito para empezar?",
+                              "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "Una idea, ubicación y fotografías iniciales."
+                              }
+                        },
+                        {
+                              "@type": "Question",
+                              "name": "¿Cómo se define el presupuesto?",
+                              "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "Según necesidades, alcance y soluciones acordadas."
+                              }
+                        }
+                  ]
+            },
+            {
+                  "@type": "BreadcrumbList",
+                  "@id": "https://noovadesigns.com/#breadcrumb",
+                  "itemListElement": [
+                        {
+                              "@type": "ListItem",
+                              "position": 1,
+                              "name": "Inicio",
+                              "item": "https://noovadesigns.com/"
+                        }
+                  ]
+            }
       ]
-    }
+}
     </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -301,7 +653,7 @@
                     <p class="intro rv">En NOOVA conectamos iluminación, automatización y tecnología con una mirada estética y funcional. Acompañamos a nuestros clientes en las decisiones y en la ejecución para que cada solución tenga sentido dentro del espacio y de su forma
                         de vivir.</p>
                 </div>
-                <div class="ph tall rv"><img src="assets/img/proy3.webp" alt="Trabajo real de NOOVA" loading="lazy" onerror="this.remove()"></div>
+                <div class="ph tall rv"><img src="assets/img/proy3.webp" width="1500" height="2000" loading="lazy" alt="Sala de estar con panel de madera, iluminación arquitectónica empotrada en el techo y altavoces de audio integrados" onerror="this.remove()"></div>
             </div>
         </section>
 
@@ -311,7 +663,7 @@
 
                 <div class="faq-split">
 
-                    <div class="ph tall rv"><img src="assets/img/cafeteria.webp" alt="Trabajo real de NOOVA" loading="lazy" onerror="this.remove()"></div>
+                    <div class="ph tall rv"><img src="assets/img/cafeteria.webp" width="900" height="1200" loading="lazy" alt="Cafetería con iluminación LED empotrada en el techo y ambiente cálido, proyecto comercial" onerror="this.remove()"></div>
                     <div class="faq-col">
                         <h2 id="h-faq" class="rv">Preguntas frecuentes</h2>
                         <details name="faq" class="rv">

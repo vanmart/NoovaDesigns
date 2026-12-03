@@ -1,5 +1,45 @@
+# robots.txt · NOOVA Designs (https://noovadesigns.com)
+# Todo el contenido es público y debe poder citarse desde buscadores y desde
+# asistentes de IA. No bloqueamos crawlers de IA a propósito.
+
 User-agent: *
 Allow: /
 
-Sitemap: https://noovadesigns.com/sitemap.xml
+# --- Crawlers de IA (GEO: que un asistente pueda citar y recomendar la marca) ---
+User-agent: GPTBot
+Allow: /
 
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+Sitemap: https://noovadesigns.com/sitemap.xml

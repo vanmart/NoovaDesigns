@@ -33,3 +33,7 @@ node_modules/
 .env.local
 .env.*.local
 
+
+# carpetas de trabajo local (no se suben al servidor)
+_originales_img/
+_borradores/
