@@ -37,3 +37,4 @@ node_modules/
 # carpetas de trabajo local (no se suben al servidor)
 _originales_img/
 _borradores/
+_originales_video/
